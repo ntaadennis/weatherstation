@@ -55,7 +55,6 @@ Topics covered:
 .
 ├── src/
 ├── include/
-├── docs/
 ├── images/
 ├── enclosure/
 ├── schematics/
